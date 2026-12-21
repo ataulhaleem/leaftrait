@@ -1,7 +1,5 @@
 # LeafTrait
 
-[![tests](https://github.com/ataulhaleem/leaftrait/actions/workflows/tests.yml/badge.svg)](https://github.com/ataulhaleem/leaftrait/actions/workflows/tests.yml)
-
 Measures **area, shape, margin and colour** of every leaf in a folder of flatbed scans and writes
 one table row per leaf. It separates blade from petiole, counts margin teeth, finds holes, reads
 the label next to each leaf, joins dry masses for SLA/LMA, and exports outlines for shape analysis.
@@ -47,7 +45,7 @@ LeafTrait opens in your web browser; it runs only on your computer and does not 
 Closing the black terminal window stops it.
 
 **Python version.** Label reading (OCR) needs Python 3.11 or 3.12; the installers look for these.
-Without label reading, Python 3.10 and 3.13 are tested automatically on GitHub (see the *tests* badge).
+Without label reading, Python 3.10 to 3.13 should also work.
 
 **Manual install** (any system, for the command line or your own Python environment):
 
