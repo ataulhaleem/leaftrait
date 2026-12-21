@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use LeafTrait, please cite it as below."
+title: "LeafTrait: leaf area, shape, margin and colour from flatbed scans"
+type: software
+authors:
+  - family-names: "Haleem"
+    given-names: "Ata Ul"
+    affiliation: "Institute of Plant Breeding, Seed Science and Population Genetics, UNIVERSITY OF HOHENHEIM"
+    orcid: "https://orcid.org/0000-0001-8182-915X"
+version: 0.3.0
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/ataulhaleem/leaftrait"
+keywords: [leaf, plant traits, image analysis, leaf area, SLA, morphometrics]

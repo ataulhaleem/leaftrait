@@ -1,0 +1,11 @@
+30 scans, 180 leaves drawn, 180 found; scans with a wrong leaf count: 0
+scale px/cm: mean 118.080 (true 118.110), max abs error 0.026 %
+            trait   n  ref_mean     bias  bias_%  MAPE_%     R2    CCC   LoA_low  LoA_high
+         area_cm2 180     3.928 0.005768  0.1468  0.2702      1      1 -0.005123   0.01666
+   blade_area_cm2 180     3.908 0.008421  0.2155  0.3993      1      1 -0.001503   0.01834
+petiole_length_mm 180     1.927 0.007655  0.3973    1.58 0.9981  0.999   -0.2501    0.2654
+      teeth_count 180      4.35   -1.028  -23.63   27.23 0.8279 0.8909    -6.741     4.685
+petiole found on 59/59 stalked leaves, on 1/121 without one
+teeth: exact on 24/54 toothed leaves, within ±1 on 24; entire leaves with 0 teeth: 122/126
+  teeth spacing <= 5 mm: n=28, exact 18, within ±2 25, mean abs error 1.04
+  teeth spacing > 5 mm: n=26, exact 6, within ±2 8, mean abs error 6.15

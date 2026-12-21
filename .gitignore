@@ -1,0 +1,41 @@
+# ---- Never publish scans, results or anything made from them (copyright / unpublished data) ----
+data/
+results/
+leaftrait_results.*
+*_overlay.jpg
+thumbs/
+# any image anywhere, except pictures made for the documentation in docs/
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.tif
+*.tiff
+*.TIF
+*.png
+*.bmp
+!docs/**/*.png
+!docs/**/*.jpg
+# synthetic benchmark images are re-created by validation/synthetic_benchmark.py
+validation/benchmark/images/
+
+# ---- Local environments and build files ----
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+Thumbs.db
+scratchpad/
+
+# ---- Launchers created by the installers ----
+LeafTrait.bat
+LeafTrait.command
+LeafTrait.sh
+
+# Notes for the maintainer
+PUBLISHING.md
