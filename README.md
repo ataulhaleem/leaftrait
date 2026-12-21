@@ -243,3 +243,7 @@ measurements in ImageJ, objects of known size), see [validation/VALIDATION.md](v
 LeafTrait is free software under the [MIT licence](LICENSE). If you use it in a publication,
 please cite it as given in [CITATION.cff](CITATION.cff) (GitHub shows a *Cite this repository*
 button).
+
+## Use of AI
+
+The code was written with the help of Claude Code (Anthropic's AI coding assistant, model Claude Opus 5.5).
